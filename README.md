@@ -89,7 +89,7 @@ See **[GCP-SETUP.md](./GCP-SETUP.md)** for full click-by-click Console screensho
 ## 1. Install & Build
 
 ```bash
-git clone https://github.com/<your-username>/gcp-cloud-build-webhooks.git
+git clone https://github.com/himanshumaurya1920/gcp-cloud-build-webhooks.git
 cd gcp-cloud-build-webhooks
 npm run install:all
 npm run build
