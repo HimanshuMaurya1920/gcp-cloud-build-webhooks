@@ -1,0 +1,31 @@
+{
+  "name": "gcp-cloud-build-webhooks",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Google Cloud Build webhook notifications (Success & Failure) via Pub/Sub Payload Unwrapping + JS UDF, Cloud Monitoring Alerts, and Cloud Run HTTP Notifier",
+  "keywords": [
+    "google-cloud-build",
+    "cloud-build",
+    "gcp",
+    "pubsub",
+    "payload-unwrapping",
+    "webhook",
+    "webhooks",
+    "cloud-monitoring",
+    "cloud-run",
+    "cloud-build-notifiers",
+    "cicd",
+    "slack-webhook",
+    "discord-webhook"
+  ],
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "test": "node server/test-demo.mjs",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:client": "npm --prefix client run dev"
+  }
+}
+

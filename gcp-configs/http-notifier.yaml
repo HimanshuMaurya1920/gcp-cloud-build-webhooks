@@ -1,0 +1,18 @@
+apiVersion: cloud-build-notifiers/v1
+kind: HTTPNotifier
+metadata:
+  name: cloud-build-demo-http-notifier
+spec:
+  notification:
+    # Notify on both successful and failed terminal build states
+    filter: build.status in [Build.Status.SUCCESS, Build.Status.FAILURE, Build.Status.TIMEOUT, Build.Status.INTERNAL_ERROR, Build.Status.CANCELLED]
+    params:
+      buildStatus: $(build.status)
+    delivery:
+      # Replace with your active ngrok HTTPS URL
+      url: https://REPLACE_WITH_YOUR_NGROK_SUBDOMAIN.ngrok-free.app/webhooks/http-notifier
+    template:
+      type: golang
+      # Upload http-template.json to your GCS bucket and reference it here
+      uri: gs://REPLACE_WITH_YOUR_BUCKET/notifiers/http-template.json
+

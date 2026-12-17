@@ -1,0 +1,14 @@
+{
+  "source": "cloud-build-notifiers/http",
+  "projectId": "{{.Build.ProjectId}}",
+  "buildId": "{{.Build.Id}}",
+  "status": "{{.Params.buildStatus}}",
+  "triggerName": "{{.Build.Substitutions.TRIGGER_NAME}}",
+  "branch": "{{.Build.Substitutions.BRANCH_NAME}}",
+  "commitSha": "{{.Build.Substitutions.SHORT_SHA}}",
+  "logUrl": "{{.Build.LogUrl}}",
+  "createTime": "{{.Build.CreateTime}}",
+  "startTime": "{{.Build.StartTime}}",
+  "finishTime": "{{.Build.FinishTime}}"
+}
+
